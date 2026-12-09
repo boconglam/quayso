@@ -1,0 +1,6 @@
+{
+  "name": "Quay Số May Mắn",
+  "description": "Ứng dụng quay số may mắn trực quan, cho phép điều chỉnh số lượt quay, dãy số tùy chọn và cài đặt trực tiếp trên điện thoại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
